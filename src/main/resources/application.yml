@@ -1,0 +1,23 @@
+
+server:
+  port: 8080
+# 启用热部署
+spring:
+  devtools:
+    restart:
+      enabled: true
+      # 设置重启的目录
+      additional-paths: src/main/java
+      # 排除不需要重启的目录
+      exclude: WEB-INF/*
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://119.34.249.108:53306/basemysql?useUnicode=true&useSSL=false&characterEncoding=utf8
+    username: root
+    password: root
+
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-value: 1 # 逻辑已删除值(默认为 1)
+      logic-not-delete-value: 0 # 逻辑未删除值(默认为 0)
