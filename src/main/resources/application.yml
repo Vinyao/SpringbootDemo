@@ -12,9 +12,9 @@ spring:
       exclude: WEB-INF/*
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://119.34.249.108:53306/basemysql?useUnicode=true&useSSL=false&characterEncoding=utf8
-    username: root
-    password: root
+    url:
+    username:
+    password:
 
 mybatis-plus:
   global-config:
