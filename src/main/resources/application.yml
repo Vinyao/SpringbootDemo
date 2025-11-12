@@ -11,10 +11,10 @@ spring:
       # 排除不需要重启的目录
       exclude: WEB-INF/*
   datasource:
-    driver-class-name: com.mysql.cj.jdbc.Driver
+    driver-class-name: com.p6spy.engine.spy.P6SpyDriver
     url:
-    username:
-    password:
+    username: root
+    password: root
 
 mybatis-plus:
   global-config:

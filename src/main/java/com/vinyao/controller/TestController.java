@@ -18,7 +18,7 @@ public class TestController {
     @RequestMapping("/test")
     public Object test() {
 //        throw new HubException("自定义异常test");
-        sysUserService.save(new SysUser());
+//        sysUserService.save(new SysUser());
         return sysUserService.list();
     }
 
